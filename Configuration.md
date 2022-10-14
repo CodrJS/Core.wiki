@@ -1,3 +1,3 @@
 # Configuration file types
 - [ ] Instance Configuration
-- [ ] Project Configuration
+- [x] [Project Configuration](/CodrJS/Core/wiki/Project-Configuration)
